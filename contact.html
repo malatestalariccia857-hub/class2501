@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>留言联系 - 计算机2501班</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">25</span>
+        <span>计算机2501</span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="about.html">班级简介</a>
+        <a href="members.html">成员风采</a>
+        <a href="schedule.html">课程活动</a>
+        <a href="gallery.html">班级相册</a>
+        <a href="contact.html" aria-current="page">留言联系</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="section-inner">
+        <h1>留言联系</h1>
+        <p>这里留给同学们写下想说的话，也欢迎为班级活动和网站内容提出建议。</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-inner grid-2">
+        <article class="notice">
+          <p class="eyebrow">Message Board</p>
+          <h2>欢迎为计算机2501班留言</h2>
+          <p>留言会通过邮件发送到班级邮箱：1055277384@qq.com。</p>
+          <ul class="tag-list">
+            <li>姓名</li>
+            <li>学号</li>
+            <li>联系方式</li>
+            <li>留言框</li>
+          </ul>
+          <div class="actions">
+            <a class="button outline" href="mailto:1055277384@qq.com?subject=计算机2501班留言">直接发邮件</a>
+          </div>
+        </article>
+
+        <form class="form-panel" action="mailto:1055277384@qq.com?subject=计算机2501班留言" method="post" enctype="text/plain">
+          <div class="form-grid">
+            <div class="field">
+              <label for="name">姓名</label>
+              <input id="name" name="姓名" type="text" placeholder="请输入姓名">
+            </div>
+            <div class="field">
+              <label for="student-id">学号</label>
+              <input id="student-id" name="学号" type="text" placeholder="请输入学号">
+            </div>
+            <div class="field">
+              <label for="contact-way">联系方式</label>
+              <input id="contact-way" name="联系方式" type="text" placeholder="QQ / 邮箱 / 电话">
+            </div>
+            <div class="field">
+              <label for="type">留言类型</label>
+              <select id="type" name="留言类型">
+                <option>班级建议</option>
+                <option>活动想法</option>
+                <option>学习交流</option>
+                <option>网站反馈</option>
+              </select>
+            </div>
+            <div class="field full">
+              <label for="message">留言内容</label>
+              <textarea id="message" name="留言内容" placeholder="写下想对计算机2501班说的话"></textarea>
+            </div>
+            <div class="field full">
+              <button class="button solid" type="submit">发送到班级邮箱</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p>天津工业大学计算机科学与技术学院 · 计算机2501班</p>
+      <p><a href="index.html">返回首页</a></p>
+    </div>
+  </footer>
+</body>
+</html>
